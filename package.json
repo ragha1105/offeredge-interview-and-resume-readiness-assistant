@@ -1,0 +1,12 @@
+{
+  "name": "offeredge-fullstack",
+  "private": true,
+  "description": "OfferEdge monorepo — UI in offeredge/, API in offeredge-backend/",
+  "scripts": {
+    "install:web": "npm install --prefix offeredge",
+    "build": "npm run build --prefix offeredge",
+    "dev": "npm run dev --prefix offeredge",
+    "preview": "npm run preview --prefix offeredge",
+    "start:api": "npm run start --prefix offeredge-backend"
+  }
+}
